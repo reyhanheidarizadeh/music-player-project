@@ -1,0 +1,172 @@
+:root{
+    --header-height:6rem;
+    --color-header:rgb(172, 192, 192);
+}
+html{
+    box-sizing: border-box;
+    width:100svw;
+    max-width: 100svw;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    box-sizing: border-box;
+    margin: 0;
+    width:100svw;
+    max-width: 100vw;
+    height: 100vh;
+    min-height: 100vh;
+    overflow-y: auto;
+
+}
+
+body .header{
+    box-sizing: border-box;
+    width: 100%;
+    height: var(--header-height);
+    background-color: var(--color-header);
+    position: fixed;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    left: 0;
+    padding-inline: 4.125rem;
+    text-transform: capitalize;
+}
+
+body .all-music {
+    box-sizing: border-box;
+    width: 100%;
+    padding-top: var(--header-height);
+    background-color:rgb(223, 236, 236);
+    padding-bottom: 180px;
+}
+
+body .all-music .musics{
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-around;
+    text-transform: capitalize;
+}
+
+body .all-music .musics .play-btn{
+    box-sizing: border-box;
+    margin-block: 10px;
+    cursor: pointer;
+    border: none;
+    background-color: transparent;
+}
+
+body .player-box{
+    box-sizing: border-box;
+    width: 100%;
+    display: none;
+    position: fixed;
+}
+
+body .player-box.active{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    bottom: 0;
+    left: 0;
+    background-color: var(--color-header);
+}
+
+body .player-box .player-name{
+    box-sizing: border-box;
+    font-weight: 500;
+    font-size: 20px;
+}
+
+body .player-box .handle-button{
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 12px;
+}
+
+body .player-box .handle-button .player-play-btn{
+    box-sizing: border-box;
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+body .player-box .handle-button .previous-btn{
+    box-sizing: border-box;
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+body .player-box .handle-button .next-btn{
+    box-sizing: border-box;
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+body .player-box .handle-time {
+    box-sizing: border-box;
+    width: 70%;
+}
+
+body .player-box .handle-time .time-row {
+    box-sizing: border-box;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+body .player-box .progress-bar{
+    box-sizing: border-box;
+    width: 100%;
+    height: 6px;
+    cursor: pointer;
+    appearance: none;
+    border-radius: 10px;
+    background-color: #d9d9d9;
+}
+
+body .player-box .current-time{
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+}
+
+body .player-box .duration{
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+}
+
+body .player-box .volume-container{
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+body .player-box .volume-container .volume{
+    box-sizing: border-box;
+    width: 100px;
+    height: 6px;
+    appearance: none;
+    border-radius: 10px;
+    background-color: #d9d9d9;
+    cursor: pointer;
+}
+
+body .player-box .volume-container .mute-btn{
+    box-sizing: border-box;
+    cursor: pointer;
+    border: none;
+    background-color: transparent;
+}
